@@ -1,3 +1,7 @@
+**Dofucks ha vuelto.** Esta bifurcación conserva el original; la versión revivida y la descarga para Windows están en [relyaw/DofucksReborn](https://github.com/relyaw/DofucksReborn).
+
+**Dofucks is back.** This fork preserves the original; the revived project and Windows download are at [relyaw/DofucksReborn](https://github.com/relyaw/DofucksReborn).
+
 # Dofucks
 
 **Using this tool may get you banned from the game. I am not responsible for any account that gets banned. You should not use this tool on your main account. Please respect the game and the other players.**
